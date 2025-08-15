@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Stay Mobile",
+    "slug": "stay-mobile",
+    "scheme": "stay",
+    "sdkVersion": "51.0.0",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png"
+  }
+}
